@@ -1,0 +1,9 @@
+/* styles for portfolio */
+body {
+  text-align: center;
+}
+
+.container {
+  width: 570px;
+  margin: 0 auto;
+}
